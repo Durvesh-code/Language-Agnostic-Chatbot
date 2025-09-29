@@ -6,7 +6,7 @@ A 24/7 Multilingual AI Helpdesk that answers student questions by searching inte
 
 This chatbot uses an intelligent, hybrid architecture to provide the most accurate answers. Based on the user's query, it decides whether to use its internal document knowledge base (RAG) or perform a live web search.
 
-![Project Flowchart](final%20flow%20chart.png)
+![Project Flowchart](Project_img.jpg)
 
 ## Features
 
