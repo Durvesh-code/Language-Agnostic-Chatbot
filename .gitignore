@@ -1,0 +1,20 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secret keys
+.env
+
+# Local Databases
+/chroma_db/
+*.json
+
+# Static files (optional, if you don't want to upload scraped images)
+/static/scraped_images/
+
+# IDE files
+.vscode/
